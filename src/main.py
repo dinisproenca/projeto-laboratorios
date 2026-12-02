@@ -17,6 +17,21 @@ from operacoes import (
 )
 
 
+def _confirmar_menu_ou_sair() -> bool:
+    """!
+    @brief Pergunta ao utilizador se pretende voltar ao menu ou fechar o programa.
+    @return True para regressar ao menu, False para encerrar o programa.
+    """
+    while True:
+        escolha = input("\nRegressar ao menu (M) ou sair do programa (S)? ").strip().upper()
+        if escolha == "M":
+            return True
+        if escolha == "S":
+            print("\nA sair do programa...")
+            return False
+        print("Opcao invalida! Responda com M (menu) ou S (sair).")
+
+
 def main() -> None:
     """!
     @brief Função principal que gere a leitura inicial e o ciclo do menu.
@@ -55,6 +70,10 @@ def main() -> None:
             break
         else:
             print("\nOpcao desconhecida! Escolha entre 0 e 6.")
+            continue
+
+        if not _confirmar_menu_ou_sair():
+            break
 
 
 if __name__ == "__main__":
