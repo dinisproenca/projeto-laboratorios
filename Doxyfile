@@ -1,0 +1,20 @@
+# Doxyfile configurado para o Projeto de Laboratórios de Informática
+DOXYFILE_ENCODING      = UTF-8
+PROJECT_NAME           = "Projeto de Laboratórios de Informática"
+PROJECT_NUMBER         = "1.0"
+PROJECT_BRIEF          = "Manipulação e análise de vetores inteiros com menu interativo"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Portuguese
+OPTIMIZE_OUTPUT_JAVA   = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+INPUT                  = src
+FILE_PATTERNS          = *.py *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = src/main.md
+SOURCE_BROWSER         = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+QUIET                  = YES
