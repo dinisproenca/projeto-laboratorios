@@ -1,0 +1,118 @@
+\doxysection{operacoes.\+py}
+\hypertarget{operacoes_8py_source}{}\label{operacoes_8py_source}\index{src/operacoes.py@{src/operacoes.py}}
+\doxymbox{\hyperlink{operacoes_8py}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00001}\doxymbox{\hyperlink{namespaceoperacoes}{00001}}\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00007}00007\ \textcolor{keyword}{from}\ leitura\ \textcolor{keyword}{import}\ ler\_inteiro}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00010}\doxymbox{\hyperlink{namespaceoperacoes_abeec03fdc7498d302f6c549c712e50d2}{00010}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_abeec03fdc7498d302f6c549c712e50d2}{diferencas\_sucessivas}}(v:\ list[int])\ -\/>\ list[int]:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00011}00011\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00012}00012\ \textcolor{stringliteral}{\ \ \ \ @brief\ Calcula\ e\ apresenta\ as\ diferenças\ entre\ elementos\ consecutivos\ do\ vetor.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00013}00013\ \textcolor{stringliteral}{\ \ \ \ @param\ v\ Vetor\ de\ inteiros\ a\ analisar.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00014}00014\ \textcolor{stringliteral}{\ \ \ \ @return\ Lista\ com\ as\ diferenças\ sucessivas\ (v[i]\ -\/\ v[i-\/1]).}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00015}00015\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00016}00016\ \ \ \ \ diferencas:\ list[int]\ =\ []}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00017}00017\ \ \ \ \ print(\textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/\ Diferencas\ sucessivas\ (v[i]\ -\/\ v[i-\/1])\ -\/-\/-\/"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00018}00018\ \ \ \ \ \textcolor{keywordflow}{for}\ i\ \textcolor{keywordflow}{in}\ range(1,\ len(v)):}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00019}00019\ \ \ \ \ \ \ \ \ diff\ =\ v[i]\ -\/\ v[i\ -\/\ 1]}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00020}00020\ \ \ \ \ \ \ \ \ diferencas.append(diff)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00021}00021\ \ \ \ \ \ \ \ \ print(f\textcolor{stringliteral}{"{}Posicao\ \{i\}\ -\/>\ \{i\ +\ 1\}\ (\{v[i]\}\ -\/\ \{v[i\ -\/\ 1]\}):\ \{diff\}"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00022}00022\ \ \ \ \ \textcolor{keywordflow}{return}\ diferencas}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00024}00024\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00025}\doxymbox{\hyperlink{namespaceoperacoes_a265a533e0938bb88410d7c86e0d65832}{00025}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_a265a533e0938bb88410d7c86e0d65832}{medias\_metades}}(v:\ list[int])\ -\/>\ tuple[float,\ float]\ |\ \textcolor{keywordtype}{None}:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00026}00026\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00027}00027\ \textcolor{stringliteral}{\ \ \ \ @brief\ Calcula\ e\ compara\ as\ médias\ da\ primeira\ e\ segunda\ metade\ do\ vetor.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00028}00028\ \textcolor{stringliteral}{\ \ \ \ @param\ v\ Vetor\ de\ inteiros\ a\ dividir\ ao\ meio.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00029}00029\ \textcolor{stringliteral}{\ \ \ \ @return\ Tuplo\ (media1,\ media2)\ ou\ None\ se\ o\ vetor\ tiver\ menos\ de\ 2\ elementos.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00030}00030\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00031}00031\ \ \ \ \ tamanho\ =\ len(v)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00032}00032\ \ \ \ \ \textcolor{keywordflow}{if}\ tamanho\ <\ 2:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00033}00033\ \ \ \ \ \ \ \ \ print(\textcolor{stringliteral}{"{}\(\backslash\)nVetor\ demasiado\ curto\ para\ dividir\ em\ duas\ metades."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00034}00034\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keywordtype}{None}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00036}00036\ \ \ \ \ meio\ =\ tamanho\ //\ 2}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00037}00037\ \ \ \ \ soma1\ =\ sum(v[:meio])}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00038}00038\ \ \ \ \ soma2\ =\ sum(v[meio:])}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00040}00040\ \ \ \ \ media1\ =\ soma1\ /\ meio}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00041}00041\ \ \ \ \ media2\ =\ soma2\ /\ (tamanho\ -\/\ meio)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00043}00043\ \ \ \ \ print(\textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/\ Media\ das\ metades\ -\/-\/-\/"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00044}00044\ \ \ \ \ print(f\textcolor{stringliteral}{"{}Primeira\ metade\ (indices\ 0..\{meio\ -\/\ 1\}):\ \{media1:.2f\}"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00045}00045\ \ \ \ \ print(f\textcolor{stringliteral}{"{}Segunda\ metade\ (indices\ \{meio\}..\{tamanho\ -\/\ 1\}):\ \{media2:.2f\}"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00047}00047\ \ \ \ \ \textcolor{keywordflow}{if}\ media1\ >\ media2:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00048}00048\ \ \ \ \ \ \ \ \ print(\textcolor{stringliteral}{"{}A\ primeira\ metade\ tem\ a\ maior\ media."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00049}00049\ \ \ \ \ \textcolor{keywordflow}{elif}\ media2\ >\ media1:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00050}00050\ \ \ \ \ \ \ \ \ print(\textcolor{stringliteral}{"{}A\ segunda\ metade\ tem\ a\ maior\ media."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{else}:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00052}00052\ \ \ \ \ \ \ \ \ print(\textcolor{stringliteral}{"{}As\ duas\ metades\ tem\ medias\ iguais."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00054}00054\ \ \ \ \ \textcolor{keywordflow}{return}\ (media1,\ media2)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00055}00055\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00057}\doxymbox{\hyperlink{namespaceoperacoes_a6bfe85d31808233ebcdbd82ac5789795}{00057}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_a6bfe85d31808233ebcdbd82ac5789795}{contar\_ocorrencias}}(v:\ list[int],\ alvo:\ int\ |\ \textcolor{keywordtype}{None}\ =\ \textcolor{keywordtype}{None})\ -\/>\ int:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00058}00058\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00059}00059\ \textcolor{stringliteral}{\ \ \ \ @brief\ Conta\ quantas\ vezes\ um\ valor\ inteiro\ escolhido\ aparece\ no\ vetor.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00060}00060\ \textcolor{stringliteral}{\ \ \ \ @param\ v\ Vetor\ de\ inteiros\ onde\ procurar.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00061}00061\ \textcolor{stringliteral}{\ \ \ \ @param\ alvo\ Valor\ inteiro\ a\ procurar\ (se\ None,\ é\ pedido\ ao\ utilizador).}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00062}00062\ \textcolor{stringliteral}{\ \ \ \ @return\ Número\ de\ ocorrências\ de\ alvo\ no\ vetor.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00063}00063\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00064}00064\ \ \ \ \ \textcolor{keywordflow}{if}\ alvo\ \textcolor{keywordflow}{is}\ \textcolor{keywordtype}{None}:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00065}00065\ \ \ \ \ \ \ \ \ alvo\ =\ ler\_inteiro(\textcolor{stringliteral}{"{}\(\backslash\)nIntroduza\ o\ valor\ inteiro\ a\ procurar:\ "{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00066}00066\ \ \ \ \ contagem\ =\ v.count(alvo)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00067}00067\ \ \ \ \ print(\textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/\ Contagem\ de\ ocorrencias\ -\/-\/-\/"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00068}00068\ \ \ \ \ print(f\textcolor{stringliteral}{"{}O\ valor\ \{alvo\}\ aparece\ \{contagem\}\ vez(es)\ no\ vetor."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00069}00069\ \ \ \ \ \textcolor{keywordflow}{return}\ contagem}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00072}\doxymbox{\hyperlink{namespaceoperacoes_a234cb13a775779f45fbcd01dbe956669}{00072}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_a234cb13a775779f45fbcd01dbe956669}{ordenar\_metades}}(v:\ list[int])\ -\/>\ list[int]:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00073}00073\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00074}00074\ \textcolor{stringliteral}{\ \ \ \ @brief\ Ordena\ a\ primeira\ metade\ por\ ordem\ crescente\ e\ a\ segunda\ por\ ordem\ decrescente.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00075}00075\ \textcolor{stringliteral}{\ \ \ \ @param\ v\ Vetor\ de\ inteiros\ original.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00076}00076\ \textcolor{stringliteral}{\ \ \ \ @return\ Novo\ vetor\ resultante\ da\ ordenação\ das\ metades.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00077}00077\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00078}00078\ \ \ \ \ tamanho\ =\ len(v)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00079}00079\ \ \ \ \ meio\ =\ tamanho\ //\ 2}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00080}00080\ \ \ \ \ primeira\_metade\ =\ sorted(v[:meio])}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00082}00082\ \ \ \ \ \textcolor{keywordflow}{if}\ tamanho\ \%\ 2\ ==\ 0:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00083}00083\ \ \ \ \ \ \ \ \ segunda\_metade\ =\ sorted(v[meio:],\ reverse=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00084}00084\ \ \ \ \ \ \ \ \ resultado\ =\ primeira\_metade\ +\ segunda\_metade}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00085}00085\ \ \ \ \ \textcolor{keywordflow}{else}:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00086}00086\ \ \ \ \ \ \ \ \ central\ =\ [v[meio]]}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00087}00087\ \ \ \ \ \ \ \ \ segunda\_metade\ =\ sorted(v[meio\ +\ 1\ :],\ reverse=\textcolor{keyword}{True})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00088}00088\ \ \ \ \ \ \ \ \ resultado\ =\ primeira\_metade\ +\ central\ +\ segunda\_metade}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00089}00089\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00090}00090\ \ \ \ \ print(\textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/\ Ordenacao\ das\ metades\ -\/-\/-\/"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00091}00091\ \ \ \ \ print(\textcolor{stringliteral}{"{}Vetor\ ordenado\ (1.a\ metade\ crescente,\ 2.a\ decrescente):"{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00092}00092\ \ \ \ \ print(resultado)}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00093}00093\ \ \ \ \ \textcolor{keywordflow}{return}\ resultado}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00094}00094\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00095}00095\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00096}\doxymbox{\hyperlink{namespaceoperacoes_a15431cf0cde647254d74505c529103f0}{00096}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_a15431cf0cde647254d74505c529103f0}{valores\_divisiveis}}(v:\ list[int],\ divisor:\ int)\ -\/>\ list[int]:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00097}00097\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00098}00098\ \textcolor{stringliteral}{\ \ \ \ @brief\ Filtra\ os\ elementos\ do\ vetor\ que\ são\ divisíveis\ por\ um\ inteiro\ não\ nulo.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00099}00099\ \textcolor{stringliteral}{\ \ \ \ @param\ v\ Vetor\ de\ inteiros\ a\ analisar.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00100}00100\ \textcolor{stringliteral}{\ \ \ \ @param\ divisor\ Divisor\ inteiro\ diferente\ de\ zero.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00101}00101\ \textcolor{stringliteral}{\ \ \ \ @return\ Lista\ de\ elementos\ divisíveis\ por\ divisor.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00102}00102\ \textcolor{stringliteral}{\ \ \ \ @throws\ ValueError\ Caso\ divisor\ seja\ igual\ a\ zero.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00103}00103\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00104}00104\ \ \ \ \ \textcolor{keywordflow}{if}\ divisor\ ==\ 0:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{raise}\ ValueError(\textcolor{stringliteral}{"{}O\ divisor\ nao\ pode\ ser\ zero."{}})}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00106}00106\ \ \ \ \ \textcolor{keywordflow}{return}\ [x\ \textcolor{keywordflow}{for}\ x\ \textcolor{keywordflow}{in}\ v\ \textcolor{keywordflow}{if}\ x\ \%\ divisor\ ==\ 0]}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00107}00107\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00108}00108\ }
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00109}\doxymbox{\hyperlink{namespaceoperacoes_a6b21b6e5c7e83e40212de1916be4ce91}{00109}}\ \textcolor{keyword}{def\ }\doxymbox{\hyperlink{namespaceoperacoes_a6b21b6e5c7e83e40212de1916be4ce91}{matriz\_somas}}(v1:\ list[int],\ v2:\ list[int])\ -\/>\ list[list[int]]:}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00110}00110\ \ \ \ \ \textcolor{stringliteral}{"{}"{}"{}!}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00111}00111\ \textcolor{stringliteral}{\ \ \ \ @brief\ Constrói\ uma\ matriz\ de\ somas\ a\ partir\ de\ dois\ vetores\ inteiros.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00112}00112\ \textcolor{stringliteral}{\ \ \ \ @param\ v1\ Primeiro\ vetor\ de\ inteiros.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00113}00113\ \textcolor{stringliteral}{\ \ \ \ @param\ v2\ Segundo\ vetor\ de\ inteiros.}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00114}00114\ \textcolor{stringliteral}{\ \ \ \ @return\ Matriz\ bidimensional\ onde\ M[i][j]\ =\ v1[i]\ +\ v2[j].}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00115}00115\ \textcolor{stringliteral}{\ \ \ \ "{}"{}"{}}}
+\DoxyCodeLine{\Hypertarget{operacoes_8py_source_l00116}00116\ \ \ \ \ \textcolor{keywordflow}{return}\ [[a\ +\ b\ \textcolor{keywordflow}{for}\ b\ \textcolor{keywordflow}{in}\ v2]\ \textcolor{keywordflow}{for}\ a\ \textcolor{keywordflow}{in}\ v1]}
+
+\end{DoxyCode}

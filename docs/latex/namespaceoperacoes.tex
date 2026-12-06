@@ -1,0 +1,165 @@
+\doxysection{Referência ao namespace operacoes}
+\hypertarget{namespaceoperacoes}{}\label{namespaceoperacoes}\index{operacoes@{operacoes}}
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+list\+[int]\+ \doxymbox{\hyperlink{namespaceoperacoes_abeec03fdc7498d302f6c549c712e50d2}{diferencas\+\_\+sucessivas}} (list\+[int]\+ v)
+\begin{DoxyCompactList}\small\item\em Calcula e apresenta as diferenças entre elementos consecutivos do vetor. \end{DoxyCompactList}\item 
+tuple\+[float, float]\+\texorpdfstring{$\vert$}{|}None \doxymbox{\hyperlink{namespaceoperacoes_a265a533e0938bb88410d7c86e0d65832}{medias\+\_\+metades}} (list\+[int]\+ v)
+\begin{DoxyCompactList}\small\item\em Calcula e compara as médias da primeira e segunda metade do vetor. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{namespaceoperacoes_a6bfe85d31808233ebcdbd82ac5789795}{contar\+\_\+ocorrencias}} (list\+[int]\+ v, int\texorpdfstring{$\vert$}{|}None alvo=None)
+\begin{DoxyCompactList}\small\item\em Conta quantas vezes um valor inteiro escolhido aparece no vetor. \end{DoxyCompactList}\item 
+list\+[int]\+ \doxymbox{\hyperlink{namespaceoperacoes_a234cb13a775779f45fbcd01dbe956669}{ordenar\+\_\+metades}} (list\+[int]\+ v)
+\begin{DoxyCompactList}\small\item\em Ordena a primeira metade por ordem crescente e a segunda por ordem decrescente. \end{DoxyCompactList}\item 
+list\+[int]\+ \doxymbox{\hyperlink{namespaceoperacoes_a15431cf0cde647254d74505c529103f0}{valores\+\_\+divisiveis}} (list\+[int]\+ v, int divisor)
+\begin{DoxyCompactList}\small\item\em Filtra os elementos do vetor que são divisíveis por um inteiro não nulo. \end{DoxyCompactList}\item 
+list\+[list\+[int]\+]\+ \doxymbox{\hyperlink{namespaceoperacoes_a6b21b6e5c7e83e40212de1916be4ce91}{matriz\+\_\+somas}} (list\+[int]\+ v1, list\+[int]\+ v2)
+\begin{DoxyCompactList}\small\item\em Constrói uma matriz de somas a partir de dois vetores inteiros. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{namespaceoperacoes_doc-func-members}
+\doxysubsection{Documentação das funções}
+\Hypertarget{namespaceoperacoes_a6bfe85d31808233ebcdbd82ac5789795}\index{operacoes@{operacoes}!contar\_ocorrencias@{contar\_ocorrencias}}
+\index{contar\_ocorrencias@{contar\_ocorrencias}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{contar\_ocorrencias()}{contar\_ocorrencias()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_a6bfe85d31808233ebcdbd82ac5789795} 
+ int operacoes.\+contar\+\_\+ocorrencias (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v}{, }\item[{int \texorpdfstring{$\vert$}{|} None }]{alvo}{ = {\ttfamily None}}\end{DoxyParamCaption})}
+
+
+
+Conta quantas vezes um valor inteiro escolhido aparece no vetor. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Vetor de inteiros onde procurar. \\
+\hline
+{\em alvo} & Valor inteiro a procurar (se None, é pedido ao utilizador). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Número de ocorrências de alvo no vetor. 
+\end{DoxyReturn}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00057}{57}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
+\Hypertarget{namespaceoperacoes_abeec03fdc7498d302f6c549c712e50d2}\index{operacoes@{operacoes}!diferencas\_sucessivas@{diferencas\_sucessivas}}
+\index{diferencas\_sucessivas@{diferencas\_sucessivas}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{diferencas\_sucessivas()}{diferencas\_sucessivas()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_abeec03fdc7498d302f6c549c712e50d2} 
+ list\+[int]\+ operacoes.\+diferencas\+\_\+sucessivas (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v}{}\end{DoxyParamCaption})}
+
+
+
+Calcula e apresenta as diferenças entre elementos consecutivos do vetor. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Vetor de inteiros a analisar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Lista com as diferenças sucessivas (v\+[i]\+ -\/ v\+[i-\/1]\+). 
+\end{DoxyReturn}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00010}{10}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
+\Hypertarget{namespaceoperacoes_a6b21b6e5c7e83e40212de1916be4ce91}\index{operacoes@{operacoes}!matriz\_somas@{matriz\_somas}}
+\index{matriz\_somas@{matriz\_somas}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{matriz\_somas()}{matriz\_somas()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_a6b21b6e5c7e83e40212de1916be4ce91} 
+ list\+[list\+[int]\+]\+ operacoes.\+matriz\+\_\+somas (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v1}{, }\item[{list\+[int]\+}]{v2}{}\end{DoxyParamCaption})}
+
+
+
+Constrói uma matriz de somas a partir de dois vetores inteiros. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v1} & Primeiro vetor de inteiros. \\
+\hline
+{\em v2} & Segundo vetor de inteiros. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Matriz bidimensional onde M\+[i]\+\+[j]\+ = v1\+[i]\+ + v2\+[j]\+. 
+\end{DoxyReturn}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00109}{109}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
+\Hypertarget{namespaceoperacoes_a265a533e0938bb88410d7c86e0d65832}\index{operacoes@{operacoes}!medias\_metades@{medias\_metades}}
+\index{medias\_metades@{medias\_metades}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{medias\_metades()}{medias\_metades()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_a265a533e0938bb88410d7c86e0d65832} 
+ tuple\+[float, float]\+ \texorpdfstring{$\vert$}{|} None operacoes.\+medias\+\_\+metades (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v}{}\end{DoxyParamCaption})}
+
+
+
+Calcula e compara as médias da primeira e segunda metade do vetor. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Vetor de inteiros a dividir ao meio. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Tuplo (media1, media2) ou None se o vetor tiver menos de 2 elementos. 
+\end{DoxyReturn}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00025}{25}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
+\Hypertarget{namespaceoperacoes_a234cb13a775779f45fbcd01dbe956669}\index{operacoes@{operacoes}!ordenar\_metades@{ordenar\_metades}}
+\index{ordenar\_metades@{ordenar\_metades}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{ordenar\_metades()}{ordenar\_metades()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_a234cb13a775779f45fbcd01dbe956669} 
+ list\+[int]\+ operacoes.\+ordenar\+\_\+metades (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v}{}\end{DoxyParamCaption})}
+
+
+
+Ordena a primeira metade por ordem crescente e a segunda por ordem decrescente. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Vetor de inteiros original. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Novo vetor resultante da ordenação das metades. 
+\end{DoxyReturn}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00072}{72}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
+\Hypertarget{namespaceoperacoes_a15431cf0cde647254d74505c529103f0}\index{operacoes@{operacoes}!valores\_divisiveis@{valores\_divisiveis}}
+\index{valores\_divisiveis@{valores\_divisiveis}!operacoes@{operacoes}}
+\doxysubsubsection{\texorpdfstring{valores\_divisiveis()}{valores\_divisiveis()}}
+{\footnotesize\ttfamily \label{namespaceoperacoes_a15431cf0cde647254d74505c529103f0} 
+ list\+[int]\+ operacoes.\+valores\+\_\+divisiveis (\begin{DoxyParamCaption}\item[{list\+[int]\+}]{v}{, }\item[{int}]{divisor}{}\end{DoxyParamCaption})}
+
+
+
+Filtra os elementos do vetor que são divisíveis por um inteiro não nulo. 
+
+
+\begin{DoxyParams}{Parâmetros}
+{\em v} & Vetor de inteiros a analisar. \\
+\hline
+{\em divisor} & Divisor inteiro diferente de zero. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Retorna}
+Lista de elementos divisíveis por divisor. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Excepções}
+{\em Value\+Error} & Caso divisor seja igual a zero. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definido na linha \doxymbox{\hyperlink{operacoes_8py_source_l00096}{96}} do ficheiro \doxymbox{\hyperlink{operacoes_8py_source}{operacoes.\+py}}.
+
